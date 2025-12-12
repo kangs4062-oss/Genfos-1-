@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Logo Generator — Generator</title>
+<link href="styles.css" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+<header class="flex justify-between items-center p-4 bg-gray-800">
+  <h1 class="text-xl font-bold">3D Logo Generator</h1>
+  <nav>
+    <a href="index.html" class="mx-2 hover:text-blue-400">Home</a>
+  </nav>
+</header>
+<div class="flex h-[calc(100vh-64px)]">
+  <div class="w-96 p-4 overflow-auto bg-gray-800">
+    <h2 class="text-xl font-semibold mb-4">Controls</h2>
+    <!-- Inserted your controls from previous HTML -->
+    <label class="block mt-2">Text (if no SVG)</label>
+    <input id="textInput" class="w-full p-2 rounded text-black" placeholder="Your brand" value="Brand">
+    <label class="block mt-2">Upload SVG</label>
+    <input id="svgInput" type="file" accept="image/svg+xml" class="w-full p-2 rounded text-black">
+    <label class="block mt-2">Font JSON</label>
+    <input id="fontInput" type="file" accept="application/json" class="w-full p-2 rounded text-black">
+    <label class="block mt-2">Material Preset</label>
+    <select id="presetMaterial" class="w-full p-2 rounded text-black">
+      <option value="gold">Gold</option>
+      <option value="chrome">Chrome</option>
+      <option value="brushed">Brushed Metal</option>
+      <option value="carbon">Carbon Fiber</option>
+      <option value="iridescent">Iridescent</option>
+    </select>
+    <div class="flex gap-2 mt-4">
+      <button id="generate" class="bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded">Generate</button>
+      <button id="exportPng" class="bg-green-500 hover:bg-green-600 px-4 py-2 rounded">Export PNG</button>
+      <button id="exportGLB" class="bg-yellow-500 hover:bg-yellow-600 px-4 py-2 rounded">Export GLB</button>
+    </div>
+  </div>
+  <div id="canvas-wrap" class="flex-1 relative bg-gray-900">
+    <div id="three-root" class="w-full h-full"></div>
+    <footer class="absolute left-2 bottom-2 text-gray-400 text-sm">Three.js + WebGPU/WebGL — Pro</footer>
+  </div>
+</div>
+<script type="module">
+// Here you can paste your full 3D generator JS from previous code (omitted for brevity)
+</script>
+</body>
+</html>
